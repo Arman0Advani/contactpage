@@ -1,0 +1,64 @@
+* {
+  background-image: linear-gradient(to right, yellow , black);
+  overflow: hidden; 
+}
+
+.div001{
+    margin-top: 10%;
+    margin-left: 25%;
+    margin-right: 25%;
+    border-right:   10px black solid;
+    border-top:     2px black solid;
+    border-bottom:  10px black solid;
+    border-left:    2px black solid;
+    border-radius: 42px;
+    text-align: center;
+    width: 50%;
+    height: 50%;
+}
+
+.inp001{
+    font-size: 13px;
+    background: none;
+    background-color:white;
+    max-width: 45%;
+    min-width: 45%;
+    text-decoration: black;
+    height: 49px;
+    border: 0px solid black;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+textarea{
+    font-size: larger;
+    background: none;
+    background-color:white;
+    text-decoration: none;
+    height: 100px;    
+    resize: none;
+    width: 90%;
+    min-width: 10%;
+    border-radius: 12px;
+    border: 0px solid black;
+    margin-bottom: 15px;
+}
+
+button{
+    font-size: medium;
+    min-width: 55px;
+    background: none;
+  background-image: linear-gradient(to right, yellow , black);
+  color: white;
+    height: 60px;    
+    resize: none;
+    width: 15%;
+    border: 0px solid black;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+h1{
+    color: white;
+    font-size: xx-large;
+}
